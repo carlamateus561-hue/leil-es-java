@@ -7,3 +7,4 @@ Este projeto consiste em um sistema de leilões desenvolvido em Java, permitindo
 - Java
 - MySQL
 - JDBC
+  
